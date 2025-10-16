@@ -1,0 +1,1 @@
+console.log("ini adalah file js dari eksternal file");
